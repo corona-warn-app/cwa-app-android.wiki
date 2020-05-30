@@ -4,38 +4,62 @@
 [Dedicated wiki page](https://github.com/corona-warn-app/cwa-app-android/wiki/4-Google-Exposure-Notifications-API)
 
 ## ZXing Embeded
-barcode scanning library by https://journeyapps.com/ based on ZXing decoder.
+Barcode scanning library by https://journeyapps.com/ based on ZXing decoder.
 
 This library is being used for embedded QR code scanning process during TAN submission to help end users of the application quickly submit their SARS-CoV-2 results without installing additional scanning software.
 
-Licensing: Apache 2.0 License
+Licensing: [Apache License 2.0](https://github.com/journeyapps/zxing-android-embedded)
 [GitHub](https://github.com/journeyapps/zxing-android-embedded)
 
 ## Joda Time
-easy to use standard date and time classes. Used for date calculations, calendar and timezone handling.
+Easy to use standard date and time classes. Used for date calculations, calendar and timezone handling.
 
-Licensing: [Apache 2.0 License](https://github.com/JodaOrg/joda-time/blob/master/LICENSE.txt)
+Licensing: [Apache License 2.0](https://github.com/JodaOrg/joda-time/blob/master/LICENSE.txt)
 [GitHub](https://github.com/JodaOrg/joda-time)  
 
+## RootBeer
+Library to check if the app is running on a rooted device.
 
-## Volley
+Licensing: [Apache License 2.0](https://github.com/scottyab/rootbeer/blob/master/LICENSE)
+[GitHub](https://github.com/scottyab/rootbeer)  
 
 ## Room
 
+Licensing: [Apache License 2.0]()
+[GitHub]()  
+
 ## SQLCipher
 
-## RootBeer
+Licensing: [Apache License 2.0]()
+[GitHub]()  
+
 
 # Build
 
 ## detekt
 
+Licensing: [Apache License 2.0](https://github.com/detekt/detekt/blob/master/LICENSE)
+[GitHub](https://github.com/detekt/detekt)  
+
 ## ktlint-gradle
+
+Licensing: [MIT](https://github.com/JLLeitschuh/ktlint-gradle/blob/master/LICENSE.txt)
+[GitHub](https://github.com/JLLeitschuh/ktlint-gradle)  
+
 
 # Testing
 
-## Mockit
+## Mockito
+
+Licensing: [MIT](https://github.com/mockito/mockito/blob/release/3.x/LICENSE)
+[GitHub](https://github.com/mockito/mockito)  
 
 ## mockk
 
+Licensing: [Apache License 2.0](https://github.com/mockk/mockk/blob/master/LICENSE)
+[GitHub](https://github.com/mockk/mockk)  
+
 ## robolectric
+
+Licensing: [MIT](https://github.com/robolectric/robolectric/blob/master/LICENSE)
+[GitHub](https://github.com/robolectric/robolectric)  
