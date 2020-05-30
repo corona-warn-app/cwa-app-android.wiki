@@ -18,15 +18,10 @@ The [Room Persistence Library](https://developer.android.com/topic/libraries/arc
 
 [SharedPreferences](https://developer.android.com/reference/android/content/SharedPreferences) is used to store the following data:
 * Application settings
-* Last calculated rsi
+* Last calculated risk levels
 
-The [EncryptedSharedPreferences](https://developer.android.com/reference/androidx/security/crypto/EncryptedSharedPreferences) implementation of SharedPreference for encryption
+For encryption, the [EncryptedSharedPreferences](https://developer.android.com/reference/androidx/security/crypto/EncryptedSharedPreferences) implementation of SharedPreference is used.
 
-
-## Database 
-The Exposure Summary from the Exposure Notification API is 
-
-- Encryption
 
 
 
