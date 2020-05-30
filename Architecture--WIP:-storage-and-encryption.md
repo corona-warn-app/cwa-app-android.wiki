@@ -16,6 +16,10 @@ The [Room Persistence Library](https://developer.android.com/topic/libraries/arc
 
 # Shared preferences 
 
+[SharedPreferences](https://developer.android.com/reference/android/content/SharedPreferences) is used to store the following data:
+* Application settings
+* Last calculated rsi
+
 The [EncryptedSharedPreferences](https://developer.android.com/reference/androidx/security/crypto/EncryptedSharedPreferences) implementation of SharedPreference for encryption
 
 
