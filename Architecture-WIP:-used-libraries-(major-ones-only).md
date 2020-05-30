@@ -29,6 +29,7 @@ Room is a persistence library that provides an abstraction layer over SQLite. In
 [Documentation](https://developer.android.com/topic/libraries/architecture/room)  
 
 ## SQLCipher
+Used to encrypt the Room database.
 
 Licensing: [BSD-3](https://github.com/sqlcipher/android-database-sqlcipher/blob/master/SQLCIPHER_LICENSE)
 [GitHub](https://github.com/sqlcipher/android-database-sqlcipher)  
