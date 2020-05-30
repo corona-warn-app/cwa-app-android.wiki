@@ -24,14 +24,14 @@ Licensing: [Apache License 2.0](https://github.com/scottyab/rootbeer/blob/master
 [GitHub](https://github.com/scottyab/rootbeer)  
 
 ## Room
+Room is a persistence library that provides an abstraction layer over SQLite. In contrary against the EncryptedSharedPreferences Room is used for storing more complex data.
 
-Licensing: [Apache License 2.0]()
-[GitHub]()  
+[Documentation](https://developer.android.com/topic/libraries/architecture/room)  
 
 ## SQLCipher
 
-Licensing: [Apache License 2.0]()
-[GitHub]()  
+Licensing: [BSD-3](https://github.com/sqlcipher/android-database-sqlcipher/blob/master/SQLCIPHER_LICENSE)
+[GitHub](https://github.com/sqlcipher/android-database-sqlcipher)  
 
 
 # Build
