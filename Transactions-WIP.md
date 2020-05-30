@@ -12,7 +12,7 @@ Retrieves the diagnosis keys from server and submits them to the Google Exposure
 
 Submits the diagnosis keys to the server.
 
-* RiskLevelTransaction
-Calculates the transaction risk level.s
+## RiskLevelTransaction
+Calculates the transaction risk level.
 
 
