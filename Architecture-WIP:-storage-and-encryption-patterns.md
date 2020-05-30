@@ -1,1 +1,0 @@
-major ones only
