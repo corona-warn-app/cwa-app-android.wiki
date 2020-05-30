@@ -16,7 +16,7 @@ The [Room Persistence Library](https://developer.android.com/topic/libraries/arc
 
 # Shared preferences 
 
-The [EncryptedSharedPreferences](https://developer.android.com/reference/androidx/security/crypto/EncryptedSharedPreferences) 
+The [EncryptedSharedPreferences](https://developer.android.com/reference/androidx/security/crypto/EncryptedSharedPreferences) implementation of SharedPreference for encryption
 
 
 ## Database 
