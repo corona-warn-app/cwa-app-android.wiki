@@ -1,7 +1,5 @@
 This is a standard Android project built with Open Source libraries. So if you are familiar with Android development it will be a no-brainer to set up this project locally and run it on your device.
 
-> Currently the device build can throw errors on emulators. For now we are just focusing to develop on devices.
-
 ## Prerequisites
 
 * Download [Android Studio](https://developer.android.com/studio) 3.6.3 or higher.
