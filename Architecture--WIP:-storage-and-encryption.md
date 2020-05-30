@@ -18,9 +18,11 @@ The [Room Persistence Library](https://developer.android.com/topic/libraries/arc
 # Shared preferences 
 
 [SharedPreferences](https://developer.android.com/reference/android/content/SharedPreferences) is used to store the following data:
-* Application settings
-* Last calculated risk levels
-* time data of tracing
+* application settings
+* last calculated risk levels
+* time data for tracing
+* time data to time background jobs
+* time data for calculation of server fetch
 
 For encryption, the [EncryptedSharedPreferences](https://developer.android.com/reference/androidx/security/crypto/EncryptedSharedPreferences) implementation of SharedPreference is used.
 
