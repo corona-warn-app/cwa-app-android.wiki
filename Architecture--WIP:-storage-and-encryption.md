@@ -7,6 +7,7 @@ Cover iOS special aspects
 - major used libaries
 - used implementation patterns
 
+
 # Storage and Encryption
 
 ## Database 
@@ -19,6 +20,7 @@ The [Room Persistence Library](https://developer.android.com/topic/libraries/arc
 [SharedPreferences](https://developer.android.com/reference/android/content/SharedPreferences) is used to store the following data:
 * Application settings
 * Last calculated risk levels
+* time data of tracing
 
 For encryption, the [EncryptedSharedPreferences](https://developer.android.com/reference/androidx/security/crypto/EncryptedSharedPreferences) implementation of SharedPreference is used.
 
