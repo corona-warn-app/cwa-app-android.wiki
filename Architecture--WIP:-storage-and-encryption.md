@@ -27,5 +27,10 @@ The [Room Persistence Library](https://developer.android.com/topic/libraries/arc
 For encryption, the [EncryptedSharedPreferences](https://developer.android.com/reference/androidx/security/crypto/EncryptedSharedPreferences) implementation of SharedPreference is used.
 
 
+# Transactions
+
+The transactions are implemented with 
+
+## Retrieval of Diagnosis Keys
 
 
