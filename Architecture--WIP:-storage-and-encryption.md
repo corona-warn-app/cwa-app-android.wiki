@@ -33,6 +33,6 @@ Concrete Data Objects:
 * the first time tracing was activated
 * wether the user was onboarded already
 
-For encryption, the [EncryptedSharedPreferences](https://developer.android.com/reference/androidx/security/crypto/EncryptedSharedPreferences) implementation of SharedPreference is used. The EncryptedSharedPreferences encrypt Key-Value Pairs with AES256SIV(Keys) and AES256GCM. The EncryptedSharedPreferences are accessed the same way as the normal Shared Preferences from Android.
+For encryption, the [EncryptedSharedPreferences](https://developer.android.com/reference/androidx/security/crypto/EncryptedSharedPreferences) implementation of SharedPreference is used. The EncryptedSharedPreferences encrypt Key-Value Pairs with AES256SIV(Keys) and AES256GCM(Values). The EncryptedSharedPreferences are accessed the same way as the normal Shared Preferences from Android.
 This way we make sure everything is accessible only by the android master chain and thus the application.
 
