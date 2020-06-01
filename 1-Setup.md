@@ -9,7 +9,10 @@ This is a standard Android project built with Open Source libraries. So if you a
 ## Server URL configuration
 
 The default server URLs are configured in the gradle.properties file. 
-For local development purposes, URLs can also be defined in the local.properties, these will override the ones in gradle.properties during build time.
+For local development purposes, URLs can also be defined in the local.properties, these will override the ones in gradle.properties during build time:   
+SUBMISSION_CDN_URL=https\://example1.example  
+DOWNLOAD_CDN_URL=https\://example2.example  
+VERIFICATION_CDN_URL=https\://example3.example  
 
 For development purposes, the following schema can be used to start the app with URLs as parameters:
 
