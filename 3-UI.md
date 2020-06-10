@@ -121,11 +121,9 @@ Create fundamental layout for your screen, use always a ConstraintLayout in a Sc
 
 ### Kotlin Class
 
-TODO to remove bullet points
 * Include bindings and if needed `viewModels` in `onCreateView()`.
 * onResume call refresh methods on viewmodel
 * onViewCreated, set clicklistener function which contains all clicklisteners
-* extends BaseFragment, use doNaviagte
 
 ```kotlin
 class MainFragment : BaseFragment() {
