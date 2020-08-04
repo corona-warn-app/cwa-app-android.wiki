@@ -5,7 +5,7 @@
 The Corona-Warn App uses the Exposure Notifications API from Google to realize COVID-19 contact tracing based on Bluetooth Low Energy. The API is currently included [here](https://github.com/corona-warn-app/cwa-app-android/tree/master/Corona-Warn-App/libs) as a lib in the repository. Please have a look at the official documentation from Google for any questions regarding the capabilities and the implementation:
 
 * [Google Exposure Notifications Overview](https://www.google.com/covid19/exposurenotifications/)
-* [Android Exposure Notification API Documentation v1.3.2](https://static.googleusercontent.com/media/www.google.com/de//covid19/exposurenotifications/pdfs/Android-Exposure-Notification-API-documentation-v1.3.2.pdf)
+* [Android Exposure Notification API Documentation](https://developers.google.com/android/exposure-notifications/exposure-notifications-api)
 * [iOS API Documentation](https://developer.apple.com/documentation/exposurenotification)
 * [Company Announcement](https://www.blog.google/inside-google/company-announcements/apple-and-google-partner-covid-19-contact-tracing-technology/)
 
